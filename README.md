@@ -5,6 +5,8 @@
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue)](https://python.org)
 [![GitHub Release](https://img.shields.io/github/v/release/cargoffer/transcend-mcp-server)](https://github.com/cargoffer/transcend-mcp-server/releases)
 [![GitHub Stars](https://img.shields.io/github/stars/cargoffer/transcend-mcp-server?style=social)](https://github.com/cargoffer/transcend-mcp-server)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-cargoffer-transcend-mcp-server-019c7a60/badge.svg)](https://www.tensorblock.co/mcp/servers/github-cargoffer-transcend-mcp-server-019c7a60)
+
 
 **A route optimization MCP server** that connects AI agents (Claude Desktop, Cline, Continue, Cursor, etc.) to the TRANSCEND logistics intelligence platform — giving LLMs real-time access to truck route optimization, toll costs, weather, parking, traffic blackspots, and fuel station pricing across Spain and Europe.
 
